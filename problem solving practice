@@ -1,0 +1,159 @@
+#even or odd
+num=1098
+if(num%2==0):
+    print("even")
+else:
+    print("odd")
+    
+#largest 3 numbers
+a=int(input("enter a number:"))
+b=int(input("enter a number:"))
+c=int(input("enter a number:"))
+if a>b and a>c:
+    print("a is largest")
+if b>a and b>c:
+    print("b is larger")
+if c>a and c>b:
+    print("c ia larger")
+    
+#second largest number
+a=[1,2,3,4,5]
+maximum=0
+sec_max=0
+for item in a:
+    if(maximum>=item):
+        maximum=item
+        sec_max=maximum
+    elif(item>=sec_max):
+        sec_max=maximum
+        maximum=item
+print(maximum,sec_max)
+
+#largest number
+a=[2,4,7,9,0]
+maximum=0
+for item in a:
+    if(item>maximum):
+       maximum=item
+print(maximum)
+
+#numbers from 1 to n
+n=100  #(int(input("enter a number:")))
+for i in range(1,n+1):
+    print(i)
+    
+#sum of first n numbers
+n=5
+sum=0
+for i in range(1,n+1):
+    sum+=i
+print("sum is:",sum)
+
+#multiplication table
+n=13
+for i in range(1,11):
+    print( n,"X",i,"=",n*i)
+n=15
+for i in range(1,11):
+    print(n,"X",i,"=",n*i)
+
+#factorial of a number
+n=10
+fact=1 #(starts with factorial 1)
+for i in range(1,n+1): #(multiplies numbers from 1 to n)
+    fact=fact * i     #(results stores in fact )
+print("factorial is:",fact)
+
+n=5
+fact=1
+for i in range(1,n+1):
+    fact=fact*i
+print("factorial is :",fact)
+
+#reverse a number
+num=432
+rev=0
+while num>0:
+    digit=num%10
+    rev=rev * 10 + digit
+    num=num//10
+print("Reversed number:",rev)
+
+num=200
+rev=0
+while num>0:
+    digit=num%10 #(takes last digit using % 10)
+    rev=rev*10+digit #(add it to rev)
+    num=num//10      #(removes lats digit) repeat until the loop becomes 0
+print("reversed number is:",rev)
+
+#count digits
+n=40
+count=0
+while n>0:
+    num=num//10
+    count +=1
+print("Number of digits:",count)
+
+num=124546
+count=0
+while num>0:
+    num-num//10
+    count+=1
+print("Number of digits",count)
+  
+
+n=124546
+count=0
+while n>0:
+    n=n//10
+    count+=1
+print("Number of digits",count)
+
+#Write a Python program to find the average of numbers in a list.
+def find_average(nums):
+    total = sum(nums)      # Step 1: Find sum of elements
+    count = len(nums)      # Step 2: Count elements
+    average = total / count  # Step 3: Calculate average
+    return average
+numbers = [10, 20, 30, 40]
+print(find_average(numbers))
+
+#example program:
+def find_avg(n):
+    total=sum(n)
+    count=len(n)
+    average=total/count
+    return average
+n=[1,2,3,4,5]
+print(find_avg(n))
+
+#Write a Python program to find the minimum and maximum value in a list.
+numbers = [10, 5, 20, 8, 3]
+# Assume first element as min and max
+minimum = numbers[0]
+maximum = numbers[0]
+# Loop through list
+for num in numbers:
+    if num < minimum:
+        minimum = num
+    if num > maximum:
+        maximum = num
+print("Minimum:", minimum)
+print("Maximum:", maximum)
+
+#Example program:
+n=[1,2,3,4,5,6,7,8,9,10]
+min=n[0]
+max=n[0]
+for num in n:
+    if num<min:
+        min=num
+    if num>max:
+        max=num
+print("min:",min)
+print("max:",max)
+
+
+
+

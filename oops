@@ -1,0 +1,24 @@
+def person(name,age):
+    name=name
+    age=age
+    def get_data():
+        return{'name':name,'age':age}
+    return{'a':get_data}
+p1=person('a',40)
+p2=person('b',20)
+print(p2['a']())
+print(p1['a']())
+
+
+class car:
+    def __init__(self,model,price):
+        self.model=model
+        self.price=price
+    def getdata(self):
+        return{self.model,self.price}
+        
+        
+c1=car("Thar",20000000)
+print(c1.model)
+print(c1.price)        
+

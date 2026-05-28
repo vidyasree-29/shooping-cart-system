@@ -1,0 +1,112 @@
+"'c=[1,2,3[4,5]]
+d=c.copy()
+d[1]=3
+d[1][0]=10
+print(id(c),id(d))
+print(c,d)
+
+a=[4,5,7]
+b=a
+b[0]=10
+b=5
+print(a,b) #output:[10,5,7]5
+
+#shallow copy
+a=[4,5,7]
+b=a.copy()
+b[0]=10
+b=5
+print(a,b)                                                                                                                                                                                                                                                
+
+a=[3,6,9]
+b=a.copy()
+b[1]=10
+b=6
+print(a,b)
+#primitive datatypes:prints same address
+a=10
+b=a
+b[1]=10
+print(id(a),id(b))
+ 
+#to store string in reverse order(1st approach)
+name="chandu"
+res=" "
+for ch in name:
+    res=ch+res
+print(res)
+
+#second approach
+name="chandu"
+res=" "
+#for for in range(length(name),-1,-1 means condition,updation)
+for i in range(5,-1,-1):
+    res=res+name[i]
+print(res)
+#third approach
+name="chandu"
+print(name[::-1])
+
+#to find maximum number
+a=[1,2,3,4]
+
+
+#primt number 
+num=8
+is_prime=True
+for i in range(2,num):
+  if(num%i==0):
+    is_prime=False
+  
+if(is_prime):
+  print("this is a prime number")
+else:
+  print("this is not a prime number")
+  
+  #dictonaries
+a=[1,2,3]
+a.append(3)
+print(a)
+d={'firstname':"virat",'lastname':"kohili"}
+print(type(d))
+
+#updating the value in a dictonary
+d={'a':10,'c':4,'j':4}
+print(d)
+print(d.update({'c':9}))
+print(d)
+
+#to update  new value
+d['k']=5
+print(d)
+
+#updating or adding the new value in a dictonary
+d={'a':10,'c':4,'j':4}
+print(d)
+print(d.update({'l':9}))
+print(d)
+
+#to delete a value from a list
+d={'a':17,'b':6}
+d.pop('a')
+print('d')
+    
+arr=[1,1,2,2,3,4,5,3]
+d={}
+
+for item in arr:
+  if(d.get(item)):
+    d[item]+=1
+  else:
+    d[item]=1 
+
+unique_values=[]
+duplicate_values=[]
+
+for each in d:
+  if(d[each]==1):
+    unique_values.append(each)
+  else:
+    duplicate_values.append(each)
+print(unique_values)
+print(dupnumbers(n=8, n2=25,)

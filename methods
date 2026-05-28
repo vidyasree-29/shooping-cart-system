@@ -1,0 +1,20 @@
+arr=[1,1,2,2,3,3,4,4,3,3,5] 
+freq={}
+from collections import counter
+print(counter(arr))
+
+data="aabbbcccddaae" 
+data_compression="" #to store results
+d={}                  #to know current frequency
+n=len(data)
+for i in range(len(data)):
+    key=data[i] #current character
+    if(d.get(key)):
+       d[key]+=1
+    else:
+       if(i!=0): 
+           data_compression+=data[i-1]+str(d[data[i-1]])
+       d={}
+       d[key]=1
+data_compression+=data[n-1]+str(d[data[n-1]])
+print(data_compression)
